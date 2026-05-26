@@ -206,7 +206,7 @@ export default function Results() {
         {activeTab === 'ai-insights' && (
           <div className="glass-card p-6">
             <h3 className="font-bold mb-4 flex items-center gap-2">
-              <Brain className="w-4 h-4 text-secondary" /> Gemini AI Deep Insights
+              <Brain className="w-4 h-4 text-secondary" /> OpenRouter AI Deep Insights
             </h3>
             <div className="prose prose-sm max-w-none">
               {(a.aiInsights || 'No AI insights available.').split('\n').map((p, i) => (

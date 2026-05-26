@@ -9,7 +9,7 @@ import { formatFileSize } from '../utils/helpers.js';
 const steps = [
   { label: 'Uploading PDF', desc: 'Sending your resume securely…' },
   { label: 'Extracting Content', desc: 'Reading and parsing resume text…' },
-  { label: 'AI Analysis', desc: 'Gemini AI is analyzing your resume…' },
+  { label: 'AI Analysis', desc: 'OpenRouter AI is analyzing your resume…' },
   { label: 'Scoring', desc: 'Calculating ATS score and metrics…' },
   { label: 'Done!', desc: 'Redirecting to your results…' },
 ];
